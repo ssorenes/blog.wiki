@@ -1,4 +1,4 @@
-# Part 1: The story about data - meaningful data made easily available
+
 Hi all! My name is Steffan Sørenes, and I work as a senior IT analyst in Equinor. I have been working with plant specific industrial IT systems since I started in Statoil in 2011. The last 4-5 years, a focus for me has been to make more meaningful data from our assets easier available – in a secure manner. Why? Below is the first part of my personal reflections around this topic.
 
 Digitalization is on everyone’s lips these days, but at Equinor, it is already part of our DNA. We are now putting our industrial strength behind digitalization, investing 1-2 billion NOK by 2020 – on top of existing IT investments. You can ready more about our ambitions, approach and digital roadmap here: https://www.equinor.com/no/hvordan-og-hvorfor/digitalisation-in-our-dna.html
